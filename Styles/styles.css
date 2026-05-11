@@ -1,0 +1,85 @@
+body {
+    background-color: beige;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+}
+
+main {
+    width: 760px;
+    margin: 30px auto;
+}
+
+table {
+    width: 100%;
+    border: 2px;
+    background-color: white;
+    text-align: center;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+caption {
+    font-weight: bold;
+    font-size: 20px;
+    padding: 12px;
+    color: red; 
+}
+
+tbody td {
+    padding: 10px;
+}
+
+textarea {
+    width: 98%;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid red;
+}
+
+button {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid red;
+  background: white;
+  color: black;
+  cursor: pointer;
+  margin-right: 10px;
+  margin-bottom: 12px;
+}
+
+#salida {
+  margin-top: 18px;
+}
+
+fieldset {
+    width: 520px;
+    height: 360px;
+    border-radius: 10px;
+    background: white;
+    color: red;
+    margin: 0 auto;
+    padding: 12px;
+    text-align: center;
+}
+
+legend {
+    font-weight: bold;
+}
+
+button {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid red;
+  background: white;
+  color: black;
+  cursor: pointer;
+}
+
+button:hover {
+  background: red;
+}
+
+footer {
+  text-align: center;
+  margin-top: 10px;
+}
